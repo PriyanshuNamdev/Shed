@@ -93,3 +93,6 @@ iOSInjectionProject/
 # Local build logs
 build_log.txt
 *.log
+
+# Impeccable design tool notes, kept locally
+.impeccable/
