@@ -96,3 +96,10 @@ build_log.txt
 
 # Impeccable design tool notes, kept locally
 .impeccable/
+
+# Website copy, App Store listing and product/design notes, kept locally (not code)
+/docs/
+/tools/
+/AppStore/
+/PRODUCT.md
+/DESIGN.md
