@@ -1,0 +1,4 @@
+{
+  "prompt": "Origin: real screenshot of the Shed iOS app (bundle com.priyanshunamdev.shed, build with the Similar Photos fix, no runtime patches) captured with xcrun simctl io on the iPhone 18 Pro Max simulator, 1320x2868, status bar overridden to 9:41; resized to 760px wide WebP. Photos shown come from a demo library of Unsplash-licensed images served by picsum.photos. Not generated.",
+  "createdAt": "2026-11-18T10:25:25.376Z"
+}

@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Shed: Storage Cleaner for iPhone</title>
+  <meta name="description" content="Shed is a free, private photo cleaner for iPhone. It finds duplicates, similar shots, screenshots and large videos, keeps the best of each and frees up space, all on your device.">
+  <meta name="theme-color" content="#080401">
+  <meta property="og:title" content="Shed: Storage Cleaner for iPhone">
+  <meta property="og:description" content="Free up space on your iPhone and keep the moments that matter. Private, on-device and free.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <!-- Bump ?v= on all three pages whenever site.css, site.js or phone3d.js change,
+       so browsers never mix a cached old file with the new page. -->
+  <link rel="stylesheet" href="assets/site.css?v=7">
+  <link rel="modulepreload" href="assets/phone3d.js?v=7">
+  <link rel="modulepreload" href="assets/vendor/three.module.min.js">
+  <script>
+    (function () {
+      var html = document.documentElement;
+      html.classList.add('js');
+      // The 3D iPhone needs WebGL 2 and module scripts. Without them, or if it
+      // isn't ready in time, the flat phones in the page stay visible.
+      if (window.WebGL2RenderingContext && 'noModule' in HTMLScriptElement.prototype) {
+        html.classList.add('webgl');
+        setTimeout(function () {
+          if (!html.classList.contains('phone-ready')) html.classList.remove('webgl');
+        }, 6000);
+      }
+    })();
+  </script>
+  <script src="assets/site.js?v=7" defer></script>
+  <script type="module" src="assets/phone3d.js?v=7" onerror="document.documentElement.classList.remove('webgl')"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="site-nav" aria-label="Main">
+    <a class="brand" href="index.html" translate="no"><svg class="logo logo-nav" viewBox="40 170 944 730" width="42" height="32" aria-hidden="true" focusable="false"><defs><clipPath id="lnc"><path d="M413.4 227.0H610.6C697.2 227.0 738.0 267.8 738.0 354.4V689.6C738.0 776.2 697.2 817.0 610.6 817.0H413.4C326.8 817.0 286.0 776.2 286.0 689.6V354.4C286.0 267.8 326.8 227.0 413.4 227.0Z"/></clipPath><linearGradient id="lns" x1="0" y1="227.0" x2="0" y2="651.8" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#E9483A"/><stop offset="1" stop-color="#FFB27A"/></linearGradient><linearGradient id="lnn" x1="0" y1="663.6" x2="0" y2="817.0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#B23F27"/><stop offset="1" stop-color="#7A2317"/></linearGradient><g id="lnphoto" clip-path="url(#lnc)"><rect x="282.0" y="223.0" width="460" height="598" fill="url(#lns)"/><circle cx="557.2" cy="504.3" r="76.8" fill="#FFF3E6"/><path d="M263.4 846.5L263.4 640.0C399.0 622.3 475.8 557.4 566.2 557.4C647.6 557.4 701.8 604.6 760.6 598.7L760.6 846.5Z" fill="#E2702E"/><path d="M263.4 846.5L263.4 687.2C385.4 657.7 475.8 687.2 548.2 728.5C620.5 769.8 683.8 728.5 760.6 710.8L760.6 846.5Z" fill="url(#lnn)"/></g></defs><g class="logo-copy logo-copy-l" transform="rotate(-12 512 1190.5)"><use href="#lnphoto" opacity="0.5"/><path class="logo-badge" d="M280.0 281.0a60 60 0 1 0 120 0a60 60 0 1 0 -120 0ZM314.0 271.0H366.0a10 10 0 0 1 0 20H314.0a10 10 0 0 1 0 -20Z" fill="#FFFFFF" fill-rule="evenodd" opacity="0.4"/></g><g class="logo-copy logo-copy-r" transform="rotate(12 512 1190.5)"><use href="#lnphoto" opacity="0.5"/><path class="logo-badge" d="M624.0 281.0a60 60 0 1 0 120 0a60 60 0 1 0 -120 0ZM658.0 271.0H710.0a10 10 0 0 1 0 20H658.0a10 10 0 0 1 0 -20Z" fill="#FFFFFF" fill-rule="evenodd" opacity="0.4"/></g><g class="logo-keeper"><use href="#lnphoto" y="-30"/></g></svg>Shed</a>
+    <ul class="nav-links">
+      <li class="nav-hide"><a href="#how-it-works">How it works</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="support.html">Support</a></li>
+    </ul>
+  </nav>
+
+  <main id="main">
+    <header class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <h1><span class="line">Free up space.</span> <span class="line">Keep the moments that matter.</span></h1>
+        <p class="hero-lede">Shed finds the duplicates, near-identical shots, screenshots and oversized videos filling your iPhone. It keeps the best of every set and clears the rest in a few taps.</p>
+        <div class="hero-action">
+          <div class="badge-stack">
+            <a class="store-badge" data-app-store href="#download"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="162" height="54"></a>
+            <span class="soon" data-coming-soon>Coming soon</span>
+          </div>
+          <p>Free and private. Your photos never leave your iPhone.</p>
+        </div>
+      </div>
+      <figure class="hero-phone">
+        <div class="phone" data-slot="hero" data-screens="home" data-yaw="-24" data-pitch="-5" data-roll="2">
+          <div class="phone-screen"><img src="assets/screens/home.webp" width="760" height="1652" alt="Shed’s home screen, showing the library’s size, the space available to free and a card for each collection." fetchpriority="high"></div>
+        </div>
+      </figure>
+    </header>
+
+    <section class="story" id="how-it-works" aria-labelledby="story-title">
+      <div class="stage" aria-hidden="true">
+        <div class="stage-glow"></div>
+        <div class="phone" data-slot="story" data-yaw="18" data-pitch="-4" data-roll="-2">
+          <div class="phone-screen">
+            <img class="is-base" src="assets/screens/home.webp" width="760" height="1652" alt="">
+            <img src="assets/screens/duplicates.webp" width="760" height="1652" alt="" data-screen="1">
+            <img src="assets/screens/cleared.webp" width="760" height="1652" alt="" data-screen="2">
+            <img src="assets/screens/similar.webp" width="760" height="1652" alt="" data-screen="3">
+            <img src="assets/screens/cleanup.webp" width="760" height="1652" alt="" data-screen="4">
+            <img src="assets/screens/large-videos.webp" width="760" height="1652" alt="" data-screen="5">
+          </div>
+        </div>
+        <div class="meter" data-meter>
+          <p class="meter-head"><span class="meter-label">Library</span><span class="meter-value"><span data-library-value>2.21</span>&nbsp;<span data-library-unit>GB</span></span></p>
+          <div class="bar-track">
+            <span class="bar-seg bar-photos" data-seg="photos" style="flex-grow:70.2"></span>
+            <span class="bar-seg bar-videos" data-seg="videos" style="flex-grow:2130"></span>
+            <span class="bar-seg bar-shots" data-seg="shots" style="flex-grow:9.8"></span>
+            <span class="bar-seg bar-freed" data-seg="freed" style="flex-grow:0"></span>
+          </div>
+          <p class="bar-legend">
+            <span><i style="background:var(--coral)"></i>Photos <span data-legend="photos">70&nbsp;MB</span></span>
+            <span><i style="background:var(--orange)"></i>Videos <span data-legend="videos">2.13&nbsp;GB</span></span>
+            <span><i style="background:#ffb38a"></i>Screenshots <span data-legend="shots">9.8&nbsp;MB</span></span>
+            <span><i class="freed-dot"></i>Freed <span data-legend="freed">0&nbsp;MB</span></span>
+          </p>
+        </div>
+      </div>
+
+      <div class="beats">
+        <div class="beat beat-intro">
+          <div class="beat-copy">
+            <h2 id="story-title">A lighter library, one step at a time.</h2>
+            <p>Shed sorts your library the moment you open it. Follow along as 2.21&nbsp;GB becomes 1.12&nbsp;GB.</p>
+          </div>
+        </div>
+
+        <article class="beat" data-step data-screen="1">
+          <div class="beat-copy">
+            <h3>Exact duplicates, found instantly.</h3>
+            <p>Every identical copy is grouped with its original. Shed keeps the best one and selects the rest, ready to clear in a single tap.</p>
+            <figure class="beat-shot"><div class="phone"><div class="phone-screen"><img src="assets/screens/duplicates.webp" width="760" height="1652" loading="lazy" alt="Duplicate Photos in Shed: groups of identical photos, the best copy of each marked Best and the extra copies selected for deletion."></div></div></figure>
+          </div>
+        </article>
+
+        <article class="beat" data-step data-screen="2" data-photos="-10">
+          <div class="beat-copy">
+            <h3>Nothing is deleted without your say.</h3>
+            <p>Every deletion is confirmed by iOS, and cleared items stay in Recently Deleted for 30&nbsp;days. You can always change your mind.</p>
+            <span class="delta">10&nbsp;MB cleared</span>
+            <figure class="beat-shot"><div class="phone"><div class="phone-screen"><img src="assets/screens/cleared.webp" width="760" height="1652" loading="lazy" alt="Shed after deleting: 10&nbsp;MB freed, all clear, with a note that deleted items stay in Recently Deleted for 30&nbsp;days."></div></div></figure>
+          </div>
+        </article>
+
+        <article class="beat" data-step data-screen="3" data-photos="-27.2">
+          <div class="beat-copy">
+            <h3>Bursts and retakes, narrowed to the best.</h3>
+            <p>Near-identical shots taken moments apart are grouped together, and Shed picks the strongest of each set. Prefer another? Make it the keeper in a tap.</p>
+            <span class="delta">27.2&nbsp;MB cleared</span>
+            <figure class="beat-shot"><div class="phone"><div class="phone-screen"><img src="assets/screens/similar.webp" width="760" height="1652" loading="lazy" alt="Similar Photos in Shed: 8 groups with 27.2 MB reclaimable, including a waterfall burst, three copies of a castle photo and a pour-over coffee burst, each with one photo marked Best."></div></div></figure>
+          </div>
+        </article>
+
+        <article class="beat" data-step data-screen="4" data-shots="-9.8">
+          <div class="beat-copy">
+            <h3>Screenshots, sorted in seconds.</h3>
+            <p>Review them one at a time with a single swipe: right to keep, left to clear. Undo is always one tap away.</p>
+            <span class="delta">9.8&nbsp;MB cleared</span>
+            <figure class="beat-shot"><div class="phone"><div class="phone-screen"><img src="assets/screens/cleanup.webp" width="760" height="1652" loading="lazy" alt="Clean-Up in Shed: one screenshot at a time, with buttons to delete, undo and keep, and a counter showing 4 of 8."></div></div></figure>
+          </div>
+        </article>
+
+        <article class="beat" data-step data-screen="5" data-videos="-1040.4">
+          <div class="beat-copy">
+            <h3>The biggest files, first.</h3>
+            <p>Large Videos brings every clip over 100&nbsp;MB to the top, largest first. A few long recordings can take up more space than thousands of photos.</p>
+            <span class="delta">1.04&nbsp;GB cleared</span>
+            <figure class="beat-shot"><div class="phone"><div class="phone-screen"><img src="assets/screens/large-videos.webp" width="760" height="1652" loading="lazy" alt="Large Videos in Shed: six videos sorted by size, the biggest 623&nbsp;MB."></div></div></figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="collections" aria-labelledby="collections-title">
+      <div class="section-inner">
+        <h2 id="collections-title">Everything worth clearing, in one place.</h2>
+        <p class="section-lede">Shed organizes your library into six collections and keeps them current as you take new photos.</p>
+        <ul class="ledger">
+          <li><h3><span class="dot" style="--dot:#4fc3e8" aria-hidden="true"></span>Screenshots</h3><p>Every screenshot you’ve taken, gathered for a quick review.</p><span class="size">Swipe to review</span></li>
+          <li><h3><span class="dot" style="--dot:#7b6ff0" aria-hidden="true"></span>Videos</h3><p>Your entire video library in one view, newest first.</p><span class="size">Newest first</span></li>
+          <li><h3><span class="dot" style="--dot:#f24e4e" aria-hidden="true"></span>Duplicate Photos</h3><p>Identical copies of the same photo, with the best one kept.</p><span class="size">Best copy kept</span></li>
+          <li><h3><span class="dot" style="--dot:#e8c547" aria-hidden="true"></span>Similar Photos</h3><p>Bursts and retakes of the same moment, with the strongest shot picked.</p><span class="size">Best shot picked</span></li>
+          <li><h3><span class="dot" style="--dot:#e85a9b" aria-hidden="true"></span>Duplicate Videos</h3><p>Identical video files, matched exactly.</p><span class="size">Exact matches</span></li>
+          <li><h3><span class="dot" style="--dot:#ff8a3d" aria-hidden="true"></span>Large Videos</h3><p>Clips over 100&nbsp;MB, largest first. Often the fastest way to free gigabytes.</p><span class="size">100&nbsp;MB and up</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section privacy" id="private" aria-labelledby="privacy-title">
+      <div class="section-inner">
+        <div>
+          <h2 id="privacy-title">Your photos never leave your iPhone.</h2>
+          <p class="section-lede">Every scan happens on the device itself. There’s no account, no upload and no cloud processing. Your library stays yours.</p>
+          <ul class="facts">
+            <li><strong>No account</strong><span>Open the app and start. There’s nothing to sign up for.</span></li>
+            <li><strong>No tracking</strong><span>No ads, no analytics and no third-party trackers.</span></li>
+            <li><strong>Access on your terms</strong><span>Share your whole library or only the photos you choose, and change it anytime in Settings.</span></li>
+            <li><strong>Completely free</strong><span>No subscription and no in-app purchases.</span></li>
+          </ul>
+          <p class="more"><a href="privacy.html">Read the privacy policy</a></p>
+        </div>
+        <figure>
+          <div class="phone" data-slot="privacy" data-screens="permission" data-yaw="-20" data-pitch="-4" data-roll="1"><div class="phone-screen"><img src="assets/screens/permission.webp" width="760" height="1652" loading="lazy" alt="Shed’s welcome screen, explaining that photos are reviewed on the device and nothing is deleted without approval."></div></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section inspect" id="look-closer" aria-labelledby="inspect-title">
+      <div class="section-inner">
+        <div>
+          <h2 id="inspect-title">Compare before you clear.</h2>
+          <p class="section-lede">Open any photo full screen, step through the rest of its group and check the camera, file size and location before you decide.</p>
+        </div>
+        <figure>
+          <div class="pair">
+            <div class="phone" data-slot="inspect" data-screens="viewer info" data-yaw="-18" data-pitch="-4" data-roll="1"><div class="phone-screen"><img src="assets/screens/viewer.webp" width="760" height="1652" loading="lazy" alt="A photo open full screen in Shed’s viewer, with the rest of its group below."></div></div>
+            <div class="phone"><div class="phone-screen"><img src="assets/screens/info.webp" width="760" height="1652" loading="lazy" alt="Shed’s photo details: camera, file name, size, exposure and a map of where it was taken."></div></div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section honest" id="recently-deleted" aria-labelledby="honest-title">
+      <div class="section-inner">
+        <h2 id="honest-title">You stay in control at every step.</h2>
+        <ol class="honest-steps">
+          <li><div><strong>Shed recommends</strong><span>It selects the extras and keeps the best of every group.</span></div></li>
+          <li><div><strong>You approve</strong><span>Nothing is removed until you confirm it in iOS.</span></div></li>
+          <li><div><strong>Recently Deleted holds it</strong><span>Cleared items stay recoverable in Photos for 30&nbsp;days.</span></div></li>
+          <li><div><strong>The space is yours again</strong><span>Empty Recently Deleted to free the space immediately.</span></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section closing" id="download" aria-labelledby="download-title">
+      <div class="section-inner">
+        <svg class="logo logo-closing" viewBox="40 170 944 730" width="220" height="170" aria-hidden="true" focusable="false"><defs><clipPath id="lcc"><path d="M413.4 227.0H610.6C697.2 227.0 738.0 267.8 738.0 354.4V689.6C738.0 776.2 697.2 817.0 610.6 817.0H413.4C326.8 817.0 286.0 776.2 286.0 689.6V354.4C286.0 267.8 326.8 227.0 413.4 227.0Z"/></clipPath><linearGradient id="lcs" x1="0" y1="227.0" x2="0" y2="651.8" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#E9483A"/><stop offset="1" stop-color="#FFB27A"/></linearGradient><linearGradient id="lcn" x1="0" y1="663.6" x2="0" y2="817.0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#B23F27"/><stop offset="1" stop-color="#7A2317"/></linearGradient><g id="lcphoto" clip-path="url(#lcc)"><rect x="282.0" y="223.0" width="460" height="598" fill="url(#lcs)"/><circle cx="557.2" cy="504.3" r="76.8" fill="#FFF3E6"/><path d="M263.4 846.5L263.4 640.0C399.0 622.3 475.8 557.4 566.2 557.4C647.6 557.4 701.8 604.6 760.6 598.7L760.6 846.5Z" fill="#E2702E"/><path d="M263.4 846.5L263.4 687.2C385.4 657.7 475.8 687.2 548.2 728.5C620.5 769.8 683.8 728.5 760.6 710.8L760.6 846.5Z" fill="url(#lcn)"/></g></defs><g class="logo-copy logo-copy-l" transform="rotate(-12 512 1190.5)"><use href="#lcphoto" opacity="0.5"/><path class="logo-badge" d="M280.0 281.0a60 60 0 1 0 120 0a60 60 0 1 0 -120 0ZM314.0 271.0H366.0a10 10 0 0 1 0 20H314.0a10 10 0 0 1 0 -20Z" fill="#FFFFFF" fill-rule="evenodd" opacity="0.4"/></g><g class="logo-copy logo-copy-r" transform="rotate(12 512 1190.5)"><use href="#lcphoto" opacity="0.5"/><path class="logo-badge" d="M624.0 281.0a60 60 0 1 0 120 0a60 60 0 1 0 -120 0ZM658.0 271.0H710.0a10 10 0 0 1 0 20H658.0a10 10 0 0 1 0 -20Z" fill="#FFFFFF" fill-rule="evenodd" opacity="0.4"/></g><g class="logo-keeper"><use href="#lcphoto" y="-30"/></g></svg>
+        <h2 id="download-title">Give your iPhone room to breathe.</h2>
+        <p>Free for iPhone. No subscription, no ads, no account.</p>
+        <a class="store-badge" data-app-store data-app-store-final href="#download"><img src="assets/app-store-badge.svg" alt="Download on the App Store" width="180" height="60" loading="lazy"></a>
+        <p class="soon" data-coming-soon>Coming soon to the App Store</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Priyanshu Namdev</span>
+    <ul>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="support.html">Support</a></li>
+      <li><a href="mailto:priyanshunamdev844@gmail.com">Contact</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

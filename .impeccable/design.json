@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-18T00:00:00Z",
+  "title": "Design System: Shed",
+  "extensions": {
+    "colorMeta": {
+      "coral": {
+        "role": "primary",
+        "displayName": "Coral",
+        "canonical": "oklch(65.3% 0.201 25)",
+        "tonalRamp": [
+          "#270000",
+          "#510001",
+          "#7f0614",
+          "#af2329",
+          "#e13e41",
+          "#ff736d",
+          "#ffa199",
+          "#ffcfc7"
+        ]
+      },
+      "burnt-orange": {
+        "role": "primary",
+        "displayName": "Burnt Orange",
+        "canonical": "oklch(66.9% 0.155 54)",
+        "tonalRamp": [
+          "#200000",
+          "#451200",
+          "#6e2b00",
+          "#9a4600",
+          "#c66300",
+          "#e58c4e",
+          "#ffb582",
+          "#ffdfb5"
+        ]
+      },
+      "ember-link": {
+        "role": "secondary",
+        "displayName": "Ember Link",
+        "canonical": "oklch(75.3% 0.155 42)",
+        "tonalRamp": [
+          "#210000",
+          "#480d00",
+          "#712600",
+          "#9e4016",
+          "#cb5d2e",
+          "#ea8760",
+          "#ffb18f",
+          "#ffdbbf"
+        ]
+      },
+      "apricot": {
+        "role": "secondary",
+        "displayName": "Apricot",
+        "canonical": "oklch(83.0% 0.104 49)",
+        "tonalRamp": [
+          "#1b0400",
+          "#3d1a04",
+          "#623419",
+          "#8a502f",
+          "#b46e47",
+          "#d39472",
+          "#f3bb9e",
+          "#ffe3cb"
+        ]
+      },
+      "mint": {
+        "role": "tertiary",
+        "displayName": "Mint",
+        "canonical": "oklch(78.6% 0.114 187)",
+        "tonalRamp": [
+          "#00120f",
+          "#002f2a",
+          "#005049",
+          "#00736a",
+          "#00988d",
+          "#50b9af",
+          "#87dbd2",
+          "#bbfef6"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Ground",
+        "canonical": "oklch(11.3% 0.018 72)",
+        "tonalRamp": [
+          "#0d0b08",
+          "#28241f",
+          "#46413b",
+          "#676058",
+          "#898177",
+          "#aba49b",
+          "#cec8c0",
+          "#f3ede7"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "canonical": "oklch(14.1% 0.021 54)",
+        "tonalRamp": [
+          "#0f0a07",
+          "#2a231f",
+          "#49403a",
+          "#6a5f58",
+          "#8d7f77",
+          "#afa29b",
+          "#d2c7c0",
+          "#f6ece7"
+        ]
+      },
+      "panel-raised": {
+        "role": "neutral",
+        "displayName": "Panel Raised",
+        "canonical": "oklch(17.6% 0.026 46)",
+        "tonalRamp": [
+          "#100a07",
+          "#2c231f",
+          "#4b3f3a",
+          "#6d5e57",
+          "#907e76",
+          "#b2a19a",
+          "#d4c6bf",
+          "#f8ece6"
+        ]
+      },
+      "soft-white": {
+        "role": "neutral",
+        "displayName": "Soft White",
+        "canonical": "oklch(97.7% 0.005 286)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252527",
+          "#424244",
+          "#616164",
+          "#828285",
+          "#a5a5a8",
+          "#c9c9cb",
+          "#eeeef0"
+        ]
+      },
+      "light-gray": {
+        "role": "neutral",
+        "displayName": "Light Gray",
+        "canonical": "oklch(73.8% 0.006 265)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#242527",
+          "#414244",
+          "#606164",
+          "#808286",
+          "#a3a5a8",
+          "#c8c9cc",
+          "#edeef1"
+        ]
+      },
+      "faint-gray": {
+        "role": "neutral",
+        "displayName": "Faint Gray",
+        "canonical": "oklch(63.7% 0.008 269)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#242527",
+          "#414245",
+          "#5f6165",
+          "#808287",
+          "#a3a5a9",
+          "#c7c9cd",
+          "#edeef2"
+        ]
+      },
+      "charcoal-line": {
+        "role": "neutral",
+        "displayName": "Charcoal Line",
+        "canonical": "oklch(31.4% 0.002 286)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424243",
+          "#616162",
+          "#828283",
+          "#a5a5a6",
+          "#c9c9ca",
+          "#eeeeef"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The hero H1 only; solid soft white, tight tracking."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles; story-chapter headings are one step smaller."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Ledger rows, reading-page H2s, FAQ questions, fact and step labels."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Paragraphs in the system face."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Light-gray sentence under a headline."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Sizes, legends, captions, footer."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "The library size in the meter panel; tabular figures."
+      }
+    },
+    "shadows": [
+      {
+        "name": "device",
+        "value": "0 0 0 1px #3d3632, 0 40px 90px -20px rgba(0,0,0,0.85), 0 12px 30px -12px rgba(0,0,0,0.6)",
+        "purpose": "The flat phone frame (the fallback without WebGL)."
+      },
+      {
+        "name": "stage-glow",
+        "value": "radial-gradient(closest-side, rgba(242,78,78,0.13 to 0.15), transparent 72%)",
+        "purpose": "Warm light behind the hero phone and the story phone (a background, not a box-shadow)."
+      },
+      {
+        "name": "logo-drop",
+        "value": "drop-shadow(0 22px 26px rgba(0,0,0,0.55))",
+        "purpose": "The large logo in the closing section."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Badge lift and FAQ chevron."
+      },
+      {
+        "name": "phone-flight",
+        "value": "easeInOutCubic over the first viewport of the story",
+        "purpose": "The hero phone flies to the story with one full turn and a 6% rise at the midpoint."
+      },
+      {
+        "name": "logo-bloom",
+        "value": "0.9s cubic-bezier(0.22, 1.25, 0.36, 1); badges after 0.6s",
+        "purpose": "The logo's copies swing out to ±12° and fade in; the remove badges pop in; hover widens to ±17°."
+      },
+      {
+        "name": "scrub-ease",
+        "value": "smoothstep (ease in and out) while a chapter's copy rises into its resting place",
+        "purpose": "Screenshot cross-fade (shader mix on the 3D phone, opacity on the flat one), meter countdown and bar segments."
+      },
+      {
+        "name": "scroll-turn",
+        "value": "up to about 10 degrees of yaw across the viewport",
+        "purpose": "Phones below the story turn a little as they scroll past."
+      },
+      {
+        "name": "badge-lift",
+        "value": "transform 0.2s",
+        "purpose": "1px hover lift on the App Store badge."
+      },
+      {
+        "name": "fade",
+        "value": "opacity 0.35s to 0.6s ease",
+        "purpose": "The 3D canvas appearing, the meter appearing once the phone lands, and chapter copy fading as it leaves its resting place."
+      },
+      {
+        "name": "nav-hairline",
+        "value": "border-color 0.3s ease",
+        "purpose": "Nav border appears after 8px of scroll."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "no flight or turning, discrete steps",
+        "purpose": "Phones stay in their own places at a fixed angle; chapters switch at 50% (0.35s opacity fade on the flat phone); transitions off."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "max-width: 860px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "App Store Badge",
+      "kind": "button",
+      "refersTo": "store-badge",
+      "description": "Apple's official badge as the primary action; lifts 1px on hover. Snippet approximates the self-hosted artwork at docs/assets/app-store-badge.svg.",
+      "html": "<div class=\"ds-badge-stack\"><a class=\"ds-store-badge\" href=\"#\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 162 54\" width=\"162\" height=\"54\" aria-hidden=\"true\"><rect x=\"0.5\" y=\"0.5\" width=\"161\" height=\"53\" rx=\"9.5\" fill=\"#000\" stroke=\"#a6a6a6\"/><path fill=\"#fff\" d=\"M31.5 27.6c0-3 2.4-4.4 2.5-4.5-1.4-2-3.5-2.3-4.3-2.3-1.8-.2-3.6 1.1-4.5 1.1-.9 0-2.4-1.1-3.9-1-2 0-3.9 1.2-4.9 3-2.1 3.7-.5 9.1 1.5 12.1 1 1.5 2.2 3.1 3.8 3 1.5-.1 2.1-1 3.9-1s2.3 1 3.9 1c1.6 0 2.6-1.5 3.6-2.9 1.1-1.7 1.6-3.3 1.6-3.4 0 0-3.2-1.2-3.2-5.1zM28.6 18.7c.8-1 1.4-2.4 1.2-3.8-1.2.1-2.6.8-3.4 1.8-.7.9-1.4 2.3-1.2 3.7 1.3.1 2.6-.7 3.4-1.7z\"/><text x=\"46\" y=\"22\" fill=\"#fff\" font-family=\"-apple-system, system-ui, sans-serif\" font-size=\"9\">Download on the</text><text x=\"46\" y=\"40\" fill=\"#fff\" font-family=\"-apple-system, system-ui, sans-serif\" font-size=\"19\" font-weight=\"600\">App Store</text></svg></a><span class=\"ds-soon\">Coming soon</span></div>",
+      "css": ".ds-badge-stack{display:flex;flex-direction:column;align-items:center;gap:6px;background:#080401;padding:16px}.ds-store-badge{display:inline-block;border-radius:10px;line-height:0;transition:transform .2s cubic-bezier(0.16,1,0.3,1),opacity .2s ease}.ds-store-badge svg{height:54px;width:auto}.ds-store-badge:hover{transform:translateY(-1px)}.ds-store-badge:active{transform:translateY(0);opacity:.85}.ds-store-badge:focus-visible{outline:2px solid #ff8a5c;outline-offset:3px;border-radius:6px}.ds-soon{font-family:ui-rounded, 'SF Pro Rounded', 'Nunito', system-ui, -apple-system, sans-serif;font-weight:700;font-size:.8125rem;color:#a8aaae}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-bar",
+      "description": "Fixed translucent bar: brand left, quiet links right, hairline once scrolled.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-brand\" href=\"#\"><span class=\"ds-brand-icon\"></span>Shed</a><ul class=\"ds-nav-links\"><li><a href=\"#\">How it works</a></li><li><a href=\"#\" aria-current=\"page\">Privacy</a></li><li><a href=\"#\">Support</a></li></ul></nav>",
+      "css": ".ds-nav{height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 24px;background:rgba(8,4,1,.68);backdrop-filter:saturate(140%) blur(14px);border-bottom:1px solid rgba(49,49,50,.7)}.ds-brand{display:inline-flex;align-items:center;gap:10px;color:#f7f7fb;text-decoration:none;font-family:ui-rounded, 'SF Pro Rounded', 'Nunito', system-ui, -apple-system, sans-serif;font-weight:700;font-size:1.1875rem}.ds-brand-icon{width:32px;height:32px;border-radius:22%;background:linear-gradient(135deg,#f24e4e,#dc7623)}.ds-nav-links{display:flex;gap:24px;margin:0;padding:0;list-style:none;font-family:-apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', Roboto, sans-serif;font-size:.9375rem}.ds-nav-links a{color:#a8aaae;text-decoration:none;padding:10px 0}.ds-nav-links a:hover,.ds-nav-links a[aria-current=page]{color:#f7f7fb}.ds-nav-links a:focus-visible,.ds-brand:focus-visible{outline:2px solid #ff8a5c;outline-offset:3px;border-radius:6px}"
+    },
+    {
+      "name": "Library Meter",
+      "kind": "custom",
+      "refersTo": "library-meter",
+      "description": "The story's measuring device: a panel with the library size, the app's composition bar (warm segments sized by bytes, mint outline for what was freed) and a tabular legend. Sits beside the phone on wide screens and above it on narrow ones; it never overlaps the phone.",
+      "html": "<div class=\"ds-meter\"><p class=\"ds-meter-head\"><span>Demo library</span><span class=\"ds-meter-value\">1.12&nbsp;GB</span></p><div class=\"ds-bar-track\"><span style=\"flex-grow:33;background:#f24e4e\"></span><span style=\"flex-grow:1090;background:#dc7623\"></span><span class=\"ds-freed\" style=\"flex-grow:1087\"></span></div><p class=\"ds-legend\"><span><i style=\"background:#f24e4e\"></i>Photos 33&nbsp;MB</span><span><i style=\"background:#dc7623\"></i>Videos 1.09&nbsp;GB</span><span><i style=\"background:#ffb38a\"></i>Screenshots 0&nbsp;MB</span><span><i style=\"box-shadow:inset 0 0 0 1.5px #4fd1c5\"></i>Freed 1.09&nbsp;GB</span></p><p class=\"ds-note\">From the screenshots on this page. Sizes are approximate.</p></div>",
+      "css": ".ds-meter{width:30rem;max-width:100%;padding:20px 22px 18px;border-radius:22px;background:#100703;border:1px solid #24150d;font-family:-apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', Roboto, sans-serif;color:#f7f7fb}.ds-meter-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:0}.ds-meter-head span:first-child{font-size:.9375rem;color:#a8aaae}.ds-meter-value{font-family:ui-rounded, 'SF Pro Rounded', 'Nunito', system-ui, -apple-system, sans-serif;font-weight:800;font-size:1.875rem;line-height:1;letter-spacing:-.01em;font-variant-numeric:tabular-nums}.ds-bar-track{display:flex;gap:3px;height:10px;margin-top:16px}.ds-bar-track span{height:100%;border-radius:5px;min-width:0}.ds-bar-track .ds-freed{background:rgba(79,209,197,.16);box-shadow:inset 0 0 0 1.5px rgba(79,209,197,.75)}.ds-legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:14px 0 0;font-size:.8125rem;color:#a8aaae;font-variant-numeric:tabular-nums}.ds-legend i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}.ds-note{margin:10px 0 0;font-size:.75rem;color:#898b90}"
+    },
+    {
+      "name": "Ledger Row",
+      "kind": "card",
+      "refersTo": "ledger-row",
+      "description": "Hairline-ruled row: dot and rounded title, description, right-aligned tabular size.",
+      "html": "<ul class=\"ds-ledger\"><li><h3><span class=\"ds-dot\" style=\"background:#e8c547\"></span>Similar Photos</h3><p>Bursts and retakes from the same day, with the best shot marked.</p><span class=\"ds-size\"><strong>27.2 MB</strong>8 groups</span></li><li><h3><span class=\"ds-dot\" style=\"background:#ff8a3d\"></span>Large Videos</h3><p>Clips over 100 MB, biggest first.</p><span class=\"ds-size\"><strong>1.93 GB</strong>6 items</span></li></ul>",
+      "css": ".ds-ledger{margin:0;padding:0 16px;list-style:none;background:#080401;border-top:1px solid #313132;font-family:-apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', Roboto, sans-serif}.ds-ledger li{display:grid;grid-template-columns:minmax(10rem,.9fr) minmax(0,1.4fr) 7rem;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid #313132}.ds-ledger h3{margin:0;display:flex;align-items:center;gap:14px;font-family:ui-rounded, 'SF Pro Rounded', 'Nunito', system-ui, -apple-system, sans-serif;font-weight:800;font-size:1.5rem;letter-spacing:-.01em;line-height:1.05;color:#f7f7fb}.ds-dot{flex:none;width:12px;height:12px;border-radius:50%}.ds-ledger p{margin:0;color:#a8aaae;line-height:1.6}.ds-size{text-align:right;color:#898b90;font-size:.875rem;font-variant-numeric:tabular-nums}.ds-size strong{display:block;font-family:ui-rounded, 'SF Pro Rounded', 'Nunito', system-ui, -apple-system, sans-serif;font-size:1.375rem;font-weight:800;color:#f7f7fb}"
+    },
+    {
+      "name": "FAQ Item",
+      "kind": "custom",
+      "refersTo": "faq-summary",
+      "description": "Native disclosure with a rounded question and a CSS chevron that rotates open.",
+      "html": "<div class=\"ds-faq\"><details open><summary>Where do deleted photos go?</summary><p>To Recently Deleted in Photos, where they stay recoverable for 30 days.</p></details><details><summary>Does Shed upload my photos?</summary><p>No. Everything is analyzed on your iPhone.</p></details></div>",
+      "css": ".ds-faq{background:#080401;padding:0 16px;border-top:1px solid #313132;font-family:-apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', Roboto, sans-serif}.ds-faq details{border-bottom:1px solid #313132}.ds-faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:20px 0;font-family:ui-rounded, 'SF Pro Rounded', 'Nunito', system-ui, -apple-system, sans-serif;font-weight:700;font-size:1.1875rem;color:#f7f7fb}.ds-faq summary::-webkit-details-marker{display:none}.ds-faq summary::after{content:'';flex:none;width:9px;height:9px;border-right:2px solid #a8aaae;border-bottom:2px solid #a8aaae;transform:translateY(-3px) rotate(45deg);transition:transform .25s cubic-bezier(0.16,1,0.3,1)}.ds-faq details[open] summary::after{transform:translateY(2px) rotate(-135deg)}.ds-faq summary:hover{color:#ffd2bd}.ds-faq summary:focus-visible{outline:2px solid #ff8a5c;outline-offset:3px;border-radius:6px}.ds-faq p{margin:0;padding-bottom:22px;color:#a8aaae;line-height:1.6}"
+    },
+    {
+      "name": "Contact Card",
+      "kind": "card",
+      "refersTo": "contact-card",
+      "description": "The one boxed container: panel fill, warm hairline, 20px radius.",
+      "html": "<div class=\"ds-contact\"><h2>Still stuck?</h2><p>Email <a href=\"#\">support</a> and describe what happened.</p></div>",
+      "css": ".ds-contact{padding:28px;border-radius:20px;background:#100703;border:1px solid #22140c;font-family:-apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI', Roboto, sans-serif}.ds-contact h2{margin:0 0 10px;font-family:ui-rounded, 'SF Pro Rounded', 'Nunito', system-ui, -apple-system, sans-serif;font-weight:800;font-size:1.5rem;letter-spacing:-.01em;color:#f7f7fb}.ds-contact p{margin:0;color:#d9dade;line-height:1.6}.ds-contact a{color:#ff8a5c;text-underline-offset:.18em;text-decoration-thickness:1px}.ds-contact a:hover{color:#f7f7fb}.ds-contact a:focus-visible{outline:2px solid #ff8a5c;outline-offset:3px;border-radius:6px}"
+    },
+    {
+      "name": "Phone",
+      "kind": "custom",
+      "description": "A 3D iPhone drawn with three.js over each flat phone placeholder: desert-titanium frame and back, black cover glass with a fresnel sheen, island, side buttons and a three-lens camera plateau, lit by a warm studio. The snippet is the flat dark frame, which is the placeholder and the fallback without WebGL.",
+      "html": "<div class=\"ds-stagewrap\"><div class=\"ds-phone\"><div class=\"ds-phone-screen\"></div></div></div>",
+      "css": ".ds-stagewrap{background:#080401;padding:24px;display:flex;justify-content:center}.ds-phone{--w:140px;position:relative;width:var(--w);aspect-ratio:760/1652;border-radius:calc(var(--w)*.17);padding:calc(var(--w)*.032);background:linear-gradient(145deg,#2c2724,#121010 55%,#231e1b);box-shadow:0 0 0 1px #3d3632,0 40px 90px -20px rgba(0,0,0,.85),0 12px 30px -12px rgba(0,0,0,.6)}.ds-phone::after{content:'';position:absolute;left:50%;top:calc(var(--w)*.058);width:calc(var(--w)*.3);height:calc(var(--w)*.088);transform:translateX(-50%);border-radius:999px;background:#000}.ds-phone-screen{width:100%;height:100%;border-radius:calc(var(--w)*.14);background:linear-gradient(180deg,#100703,#080401)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Warm Darkroom",
+    "overview": "Shed's world is the app's own, carried to the web unchanged: a warm near-black room where the heat comes from coral and burnt orange, spent on data (the library's makeup) and on the app's own screenshots. Everything else is soft white text, cool grays and hairline rules on brown-black. The surfaces read like a ledger lit by a single lamp: dense facts, tabular numerals, thin dividers, no decoration that isn't a measurement.\n\nThe product is the hero. A 3D iPhone in desert titanium, built in code and lit by a warm studio, carries the real screenshots; the hero beside it is plain description, not a slogan over a number. Rounded heavy headings (SF Pro Rounded, falling back to self-hosted Nunito 700/800) carry the voice of the app's `.rounded` system font; body copy stays in the plain system face. The app's composition bar is the measuring device, inside a quiet meter panel in the story and as a thin rule under each reading-page title.\n\nMotion is one flight and one scrubbed sequence: the hero phone flies into the story with one full turn, then each chapter's screen cross-fades in as its copy settles while the meter counts down. Later phones only turn a little as they scroll past. The logo blooms: its two copies swing out from behind the kept photo and their remove badges appear. Reduced motion keeps every phone in place, switches chapters discretely and shows the logo already fanned.",
+    "keyCharacteristics": [
+      "Dark-only, warm-black ground; `color-scheme: dark`.",
+      "A 3D iPhone carrying real screenshots, with the flat dark frame as its fallback.",
+      "Descriptive hero: headline, one plain paragraph, the badge.",
+      "Rounded heavy display type with tabular numerals for every size figure.",
+      "Hairline-ruled lists (ledger, facts, steps, FAQ) instead of cards."
+    ],
+    "rules": [
+      {
+        "name": "The Gradient Stays in the App Rule",
+        "body": "The coral-to-orange gradient appears only where the app draws it (its screenshots and icon). Headings, numbers, buttons and panels on the page use solid colours; the App Store badge is Apple's own black artwork.",
+        "section": "colors"
+      },
+      {
+        "name": "The Mint Means Freed Rule",
+        "body": "On the web, mint marks space returned to the person. It never colours a category, a heading or a link.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "Every size, count or delta uses tabular numerals so values can change in place without the line jittering.",
+        "section": "typography"
+      },
+      {
+        "name": "The Rounded Voice Rule",
+        "body": "Headings and numbers are always the rounded display face; body copy is never set in it.",
+        "section": "typography"
+      },
+      {
+        "name": "The Objects Cast Shadows Rule",
+        "body": "Only things that exist physically (the phone, an app icon) cast shadows or carry lighting. Panels, rows and text sit flat.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Clear Phone Rule",
+        "body": "Nothing sits on top of the phone. Copy fades before it reaches it, the meter waits until it has landed, and layouts keep them in separate columns or rows.",
+        "section": "layout"
+      }
+    ],
+    "dos": [
+      "**Do** keep the ground warm near-black (#080401) and lift sections only to panel (#100703) with a warm hairline.",
+      "**Do** set every number in the rounded 800 face with tabular figures.",
+      "**Do** use the composition bar's coral / burnt-orange / apricot triad when showing a library's makeup, and mint only for what has been freed.",
+      "**Do** show the product through real screenshots on the phone.",
+      "**Do** divide lists with charcoal hairlines rather than boxing each item.",
+      "**Do** drop the flight and turning under reduced motion and switch chapters discretely."
+    ],
+    "donts": [
+      "**Don't** apply the coral-to-orange gradient to headings, numbers, buttons, borders or panels; it stays in the app.",
+      "**Don't** put a giant number or a full-width bar in the hero; the hero describes the app.",
+      "**Don't** let copy, the meter or any panel overlap the phone.",
+      "**Don't** introduce a light theme or light panels; the product is dark-only.",
+      "**Don't** use mint for categories, links or decoration.",
+      "**Don't** replace the official App Store badge with a custom button."
+    ]
+  }
+}
