@@ -1,11 +1,9 @@
 import Foundation
 
-#warning("Replace the placeholder privacy policy and support URLs in AppLinks.swift before submitting to the App Store")
-
-/// Web pages the app links to. App Review requires a privacy policy link inside the app.
+/// Web pages the app links to, served by GitHub Pages from docs/. App Review requires a privacy policy link inside the app.
 enum AppLinks {
-    static let privacyPolicy = URL(string: "https://example.com/shed/privacy")!
-    static let support = URL(string: "https://example.com/shed/support")!
+    static let privacyPolicy = URL(string: "https://priyanshunamdev.github.io/Shed/privacy.html")!
+    static let support = URL(string: "https://priyanshunamdev.github.io/Shed/support.html")!
 
     /// "1.0 (1)", read from the bundle so it always matches the build
     static var version: String {
