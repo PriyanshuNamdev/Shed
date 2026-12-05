@@ -66,9 +66,9 @@ If you host the `docs` folder with GitHub Pages (Settings › Pages › Deploy f
 
 | Field | URL |
 |---|---|
-| Support URL (required) | https://priyanshunamdev.github.io/Shed/support.html |
-| Privacy Policy URL (required) | https://priyanshunamdev.github.io/Shed/privacy.html |
-| Marketing URL (optional) | https://priyanshunamdev.github.io/Shed/ |
+| Support URL (required) | https://shed-liart.vercel.app/support.html |
+| Privacy Policy URL (required) | https://shed-liart.vercel.app/privacy.html |
+| Marketing URL (optional) | https://shed-liart.vercel.app/ |
 
 Use the same privacy and support links in `Shed/AppLinks.swift`.
 
