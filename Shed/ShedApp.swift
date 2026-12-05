@@ -1,6 +1,6 @@
 import SwiftUI
 
-@main struct DecimaApp: App {
+@main struct ShedApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()

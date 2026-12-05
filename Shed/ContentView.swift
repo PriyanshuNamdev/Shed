@@ -1,10 +1,15 @@
 import SwiftUI
 import Photos
+import UIKit
 
 struct ContentView: View {
     @State private var manager = GalleryManager()
     @State private var displayedLibrarySize: Double = 0
     @State private var displayedReclaimable: Double = 0
+    @State private var showSettings = false
+
+    @Environment(\.scenePhase) private var scenePhase
+    @Environment(\.openURL) private var openURL
 
     let columns = [
         GridItem(.flexible(), spacing: 16),
@@ -24,10 +29,32 @@ struct ContentView: View {
                         denyAction: { /* Do nothing or dismiss */ }
                     )
                 } else {
-                    Text("Please enable photo access in Settings.")
-                        .foregroundColor(.lightGray)
+                    photoAccessOff
                 }
             }
+        }
+        .onChange(of: scenePhase) { _, phase in
+            // Pick up access turned on in Settings while the app was in the background
+            if phase == .active && (manager.authorizationStatus == .denied || manager.authorizationStatus == .restricted) {
+                manager.checkAuthorization()
+            }
+        }
+    }
+
+    /// Shown when Photos access is denied or restricted
+    private var photoAccessOff: some View {
+        ContentUnavailableView {
+            Label("Photo Access Is Off", systemImage: "photo.on.rectangle")
+        } description: {
+            Text("Turn on access in Settings so Shed can find duplicates, large videos and screenshots.")
+        } actions: {
+            Button("Open Settings") {
+                if let url = URL(string: UIApplication.openSettingsURLString) {
+                    openURL(url)
+                }
+            }
+            .buttonStyle(.glassProminent)
+            .tint(.coralRed)
         }
     }
 
@@ -36,9 +63,24 @@ struct ContentView: View {
             VStack(alignment: .leading, spacing: 24) {
                 // Header
                 VStack(alignment: .leading, spacing: 8) {
-                    Text("Clean Up Your Library")
-                        .font(.largeTitle.bold())
-                        .foregroundColor(.softWhite)
+                    HStack(alignment: .center, spacing: 0) {
+                        // Title size (not Large Title) so it stays on one line next to the gear on every iPhone
+                        Text("Clean Up Your Library")
+                            .font(.title.bold())
+                            .foregroundColor(.softWhite)
+                        Spacer(minLength: 12)
+                        Button {
+                            showSettings = true
+                        } label: {
+                            Image(systemName: "gearshape")
+                                .font(.title3)
+                                .foregroundStyle(.white)
+                                .frame(width: 44, height: 44)
+                                .glassEffect(.regular.interactive(), in: .circle)
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityLabel("Settings")
+                    }
                     Text("Find duplicates, large videos and screenshots that are taking up space.")
                         .font(.callout)
                         .foregroundColor(.lightGray)
@@ -101,6 +143,9 @@ struct ContentView: View {
         }
         .refreshable {
             await manager.refresh()
+        }
+        .sheet(isPresented: $showSettings) {
+            SettingsView()
         }
         .onAppear {
             countUp()
