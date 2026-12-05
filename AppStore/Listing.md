@@ -4,7 +4,7 @@ Copy each block into App Store Connect. Character counts were checked against Ap
 
 ## Name (30 max)
 ```text
-Shed: Storage Cleaner
+Shed: Gallery Optimiser
 ```
 Check that this name is free in App Store Connect before submitting. A fallback if it's taken: `Shed – Clean Up Photos`.
 
@@ -15,7 +15,7 @@ Delete duplicates, free space
 
 ## Keywords (100 max)
 ```text
-photo,similar,screenshot,video,clean,cleanup,gallery,remove,declutter,swipe,memory,camera,roll
+photo,similar,screenshot,video,cleaner,cleanup,storage,remove,declutter,swipe,memory,camera,roll
 ```
 These don't repeat any words from the name or subtitle, because Apple already indexes those.
 

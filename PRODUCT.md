@@ -58,7 +58,7 @@ Shed finds the photos and videos taking up space on an iPhone and helps people c
 
 ## Brand Commitments
 
-- Name: Shed. App Store name: "Shed: Storage Cleaner" (planned).
+- Name: Shed. App Store name: "Shed: Gallery Optimiser" (planned).
 - The app is dark-only. Its palette is defined in `Shed/Theme/Color+Theme.swift`:
   - near-black #080401
   - deep brown-black #100703
