@@ -11,11 +11,14 @@ struct PermissionView: View {
             VStack(alignment: .leading, spacing: 0) {
                 // Header
                 HStack {
-                    HStack(spacing: 6) {
-                        Image(systemName: "sparkles")
-                            .foregroundColor(.coralRed)
+                    // Same lockup as the website's nav: the icon's fanned photos (docs/assets/logo.svg) and the name in bold rounded
+                    HStack(spacing: 10) {
+                        Image(.logoMark)
+                            .resizable()
+                            .frame(width: 42, height: 32)
+                            .accessibilityHidden(true)
                         Text("Shed")
-                            .font(.system(size: 16, weight: .semibold))
+                            .font(.system(size: 19, weight: .bold, design: .rounded))
                             .foregroundColor(.white)
                     }
                     Spacer()
