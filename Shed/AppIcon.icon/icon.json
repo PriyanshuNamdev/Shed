@@ -1,0 +1,131 @@
+{
+  "fill-specializations": [
+    {
+      "value": {
+        "linear-gradient": [
+          "srgb:0.87451,0.87843,0.89412,1.00000",
+          "srgb:0.93725,0.54118,0.39608,1.00000"
+        ],
+        "orientation": {
+          "start": {
+            "x": 0.5,
+            "y": 0.42
+          },
+          "stop": {
+            "x": 0.5,
+            "y": 1.0
+          }
+        }
+      }
+    },
+    {
+      "appearance": "dark",
+      "value": {
+        "linear-gradient": [
+          "srgb:0.07843,0.08235,0.09412,1.00000",
+          "srgb:0.29804,0.11373,0.06275,1.00000"
+        ],
+        "orientation": {
+          "start": {
+            "x": 0.5,
+            "y": 0.42
+          },
+          "stop": {
+            "x": 0.5,
+            "y": 1.0
+          }
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "name": "keeper",
+      "layers": [
+        {
+          "image-name": "keeper.svg",
+          "name": "keeper",
+          "glass": true
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0
+      }
+    },
+    {
+      "name": "copies",
+      "layers": [
+        {
+          "image-name": "remove-badges.svg",
+          "name": "remove badges",
+          "glass": true,
+          "opacity": 0.4
+        },
+        {
+          "image-name": "copy-left.svg",
+          "name": "copy left",
+          "glass": true,
+          "opacity": 0.5
+        },
+        {
+          "image-name": "copy-right.svg",
+          "name": "copy right",
+          "glass": true,
+          "opacity": 0.5
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.12
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.45
+      }
+    },
+    {
+      "name": "glass-pane",
+      "layers": [
+        {
+          "image-name": "glass-pane.svg",
+          "name": "glass-pane",
+          "glass": true,
+          "opacity-specializations": [
+            {
+              "value": 0.2
+            },
+            {
+              "appearance": "dark",
+              "value": 0.06
+            }
+          ]
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.7
+      },
+      "blur-material": 0.7,
+      "refractivity": true,
+      "refractivity-strength": 0.8,
+      "refractivity-depth": 0.6,
+      "specular": true,
+      "lighting": "individual"
+    }
+  ],
+  "supported-platforms": {
+    "circles": [
+      "watchOS"
+    ],
+    "squares": "shared"
+  }
+}

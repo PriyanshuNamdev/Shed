@@ -1,6 +1,6 @@
-# Decima
+# Shed
 
-Decima is a SwiftUI iOS app that helps you free up storage by cleaning up your Photos library. It scans your library, groups clutter into categories (screenshots, duplicates, look-alikes, large videos), and lets you review and delete it in bulk or one card at a time.
+Shed is a SwiftUI iOS app that helps you free up storage by cleaning up your Photos library. It scans your library, groups clutter into categories (screenshots, duplicates, look-alikes, large videos), and lets you review and delete it in bulk or one card at a time.
 
 Everything runs on-device. No photos or analysis results leave your phone.
 
@@ -36,15 +36,15 @@ Device families: iPhone, iPad and Vision (`TARGETED_DEVICE_FAMILY = 1,2,7`).
 ## Getting started
 
 ```bash
-git clone https://github.com/PriyanshuNamdev/Decima.git
-cd Decima
-open Decima.xcodeproj
+git clone https://github.com/PriyanshuNamdev/Shed.git
+cd Shed
+open Shed.xcodeproj
 ```
 
-1. Select the **Decima** scheme and a device or simulator.
+1. Select the **Shed** scheme and a device or simulator.
 2. In *Signing & Capabilities*, choose your own development team. The bundle identifier is currently `com.gallerycleaner.appf57c4e9d`; change it if it conflicts with your account.
 3. Build and run (⌘R).
-4. Grant Photos access when prompted. Decima needs **read/write** access, because deleting requires it.
+4. Grant Photos access when prompted. Shed needs **read/write** access, because deleting requires it.
 
 There are no third-party dependencies and no package manager setup.
 
@@ -52,17 +52,17 @@ There are no third-party dependencies and no package manager setup.
 
 The app declares `NSPhotoLibraryUsageDescription` (set in the build settings, since the Info.plist is generated):
 
-> Decima needs access to your photos to find duplicates, large videos and screenshots. Everything stays on your device.
+> Shed needs access to your photos to find duplicates, large videos and screenshots. Everything stays on your device.
 
 Both full and limited library access are supported. With limited access, only the photos you've shared with the app are scanned.
 
 ## Project structure
 
 ```
-Decima/
-├── Decima.xcodeproj
-└── Decima/
-    ├── DecimaApp.swift              App entry point (forces dark mode)
+Shed/
+├── Shed.xcodeproj
+└── Shed/
+    ├── ShedApp.swift                App entry point (forces dark mode)
     ├── ContentView.swift            Dashboard: storage summary and category cards
     ├── Models/
     │   ├── MediaCategory.swift      The six categories: titles, icons, colors, large-video threshold
